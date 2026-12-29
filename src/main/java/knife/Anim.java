@@ -20,8 +20,8 @@ public final class Anim {
     private static void input() {
         Minecraft mc = Minecraft.getInstance();
         boolean free = mc.screen == null;
-        boolean h = free && InputConstants.isKeyDown(mc.getWindow(), InputConstants.KEY_H);
-        boolean j = free && InputConstants.isKeyDown(mc.getWindow(), InputConstants.KEY_N);
+        boolean h = free && InputConstants.isKeyDown(mc.getWindow(), InputConstants.KEY_1);
+        boolean j = free && InputConstants.isKeyDown(mc.getWindow(), InputConstants.KEY_3);
         if (h && !hWas) start = System.nanoTime();
         if (j && !jWas) { style = (style + 1) % NAMES.length; start = System.nanoTime();
             if (mc.player != null) mc.player.displayClientMessage(Component.literal(NAMES[style]), true);
