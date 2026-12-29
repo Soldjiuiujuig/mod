@@ -1,0 +1,1 @@
+{"required":true,"package":"knife.mixin","compatibilityLevel":"JAVA_21","client":["HandMixin","TickMixin"],"injectors":{"defaultRequire":1}}
