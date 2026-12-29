@@ -1,5 +1,4 @@
 package knife;
-
 import com.mojang.blaze3d.platform.InputConstants;
 import com.mojang.blaze3d.vertex.PoseStack;
 import com.mojang.math.Axis;
@@ -10,7 +9,7 @@ import net.minecraft.resources.Identifier;
 import net.minecraft.tags.ItemTags;
 import net.minecraft.world.item.ItemStack;
 
-/** H - осмотреть нож, N - выбрать нож. */
+/** 1 - осмотреть нож, 3 - выбрать нож. */
 public final class Anim {
     private static final String[] NAMES = {"Обычный меч", "M9 Bayonet", "Stiletto", "Butterfly"};
     private static final float[] SECONDS = {2.6f, 2.6f, 2.2f, 2.0f};
